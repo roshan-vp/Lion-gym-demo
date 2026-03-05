@@ -12,7 +12,7 @@ const Contact = () => {
     },
     onSubmit: (values) => {
       
-      const phone = '+918590733662';
+      const phone = '8888888888'; // Replace with your actual phone number
       
       const text = `
 New Gym enquiry
@@ -86,14 +86,14 @@ Question: ${values.messege}
         <div className="contact-info">
           <div className="info-item">
             <h4>Phone Numbers</h4>
-            <a href="tel:+916282120421">
-              <p>+91 00000 00000 (Poojappura)</p>
+            <a href="tel:+8888888888">
+              <p>+91 88888 88888 (Poojappura)</p>
             </a>
-            <a href="tel:+918921745887">
-              <p>+91 00000 00000 (Sreekariyam, Kesavadasapuram)</p>
+            <a href="tel:+8888888888">
+              <p>+91 88888 88888 (Sreekariyam, Kesavadasapuram)</p>
             </a>
-            <a href="tel:+919633686730">
-              <p>+91 00000 00000 (Vattiyoorkavu, Vazhuthacaud)</p>
+            <a href="tel:+8888888888">
+              <p>+91 88888 88888 (Vattiyoorkavu, Vazhuthacaud)</p>
             </a>
           </div>
           <div className="info-item">
